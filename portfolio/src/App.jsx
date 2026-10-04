@@ -1,18 +1,13 @@
-// src/pages/Home.jsx
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import About from "./components/About";
-import Skills from "./components/Skills";
+// src/App.jsx
+import { Routes, Route } from "react-router-dom";
+import Home from "./pages/Homepage";
+import ProjectDetail from "./pages/ProjectDetail";
 
-export default function Home() {
+export default function App() {
   return (
-    <>
-      <Navbar />
-      <main>
-        <Hero />
-        <About />
-        {<Skills />}
-      </main>
-    </>
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/projects/:slug" element={<ProjectDetail />} />
+    </Routes>
   );
 }

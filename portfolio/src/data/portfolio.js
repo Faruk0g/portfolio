@@ -166,3 +166,42 @@ export const projects = [
     screenshots: [],
   },
 ];
+
+export const resume = {
+  file: "/resume.pdf", // put your CV in public/resume.pdf
+  education: [
+    {
+      degree: "B.Eng, Electrical & Electronics Engineering",
+      school: "Bells University of Technology",
+      period: "2020 - 2024",
+    },
+  ],
+  experience: [
+    {
+      role: "Web Developer (Freelance)",
+      company: "Self-employed",
+      period: "Present",
+      points: [
+        "Build and launch websites for Nigerian businesses",
+        "Online stores with Paystack payments and order tracking",
+        "React, Node.js and Supabase projects",
+      ],
+    },
+    {
+      role: "Electrical Designs Intern",
+      company: "Consultant Collaborative Partnership",
+      period: "Aug - Oct 2022, Mar - Sep 2023",
+      points: [
+        "AutoCAD electrical drawings",
+        "BOQ and tender documents",
+        "Load calculations (basic)",
+      ],
+    },
+  ],
+  certifications: [
+    { label: "HTML & CSS", status: "Completed" },
+    { label: "JavaScript", status: "Completed" },
+    { label: "React", status: "In Progress" },
+    { label: "Python", status: "Learning" },
+  ],
+};
