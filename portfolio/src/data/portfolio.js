@@ -205,3 +205,32 @@ export const resume = {
     { label: "Python", status: "Learning" },
   ],
 };
+
+export const journey = [
+  {
+    id: "react",
+    icon: "code",
+    title: "React Journey",
+    date: "Sep 10, 2026",
+    excerpt:
+      "From confusion to confidence. React is actually easier than I thought!",
+    body: "State, props and components felt like a lot at first. Building real projects (a storefront, a dashboard, and now this portfolio) made it click. Next up: advanced patterns, Next.js and TypeScript.",
+  },
+  {
+    id: "weartee",
+    icon: "rocket",
+    title: "Shipping WearTee.ng",
+    date: "Sep 30, 2026",
+    excerpt: "Taking a client store from idea to live site with real payments.",
+    body: "Backend on Render, Supabase for storage, Paystack with server-side verification, and a custom domain with SSL. Going live taught me more than any tutorial did.",
+  },
+  {
+    id: "focus",
+    icon: "laptop",
+    title: "Daily Focus",
+    date: "Aug 28, 2026",
+    excerpt:
+      "Staying consistent, limiting distractions and coding every single day.",
+    body: "I'm aiming for a few distraction-free hours of coding every day: one project at a time, finish what I start, and ship small improvements often.",
+  },
+];
