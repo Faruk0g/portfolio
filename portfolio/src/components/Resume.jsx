@@ -51,7 +51,7 @@ export default function Resume() {
               <h3>Download My Resume</h3>
               <p>Get a detailed look at my experience, skills and education.</p>
               <a href={resume.file} download className="btn btn-dark">
-                <Download size={16} /> Download Resume (PDF)
+                <Download size={16} /> Download Resume (DOCX)
               </a>
             </div>
 

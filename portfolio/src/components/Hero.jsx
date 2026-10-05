@@ -57,12 +57,8 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* right: photo + skill badges */}
+        {/* right: skill badges */}
         <div className="hero__visual">
-          <div className="hero__photo">
-            <img src={profile.avatar} alt={profile.fullName} />
-          </div>
-
           <ul className="hero__badges">
             {heroBadges.map(({ label, icon }) => {
               const Icon = icons[icon];

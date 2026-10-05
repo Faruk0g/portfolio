@@ -7,8 +7,7 @@ export const profile = {
   location: "Lagos, Nigeria",
   email: "Farukolowoeyo@gmail.com",
   github: "https://github.com/Faruk0g",
-  linkedin: "https://linkedin.com/in/your-handle", // replace
-  avatar: "/images/ola.jpg",
+  linkedin: "https://www.linkedin.com/in/olowoeyo-faruq-6956b327a/",
 };
 
 export const navLinks = [
@@ -57,17 +56,20 @@ export const skills = [
   { key: "js", label: "JavaScript", color: "#f0c800" },
   { key: "react", label: "React", color: "#28b5d8" },
   { key: "node", label: "Node.js", color: "#3c873a" },
+  { key: "express", label: "Express.js", color: "#7d7d7d" },
   { key: "supabase", label: "Supabase", color: "#3ecf8e" },
+  { key: "paystack", label: "Paystack", color: "#0ba4db" },
   { key: "git", label: "Git & GitHub", color: "#f05032" },
   { key: "tailwind", label: "Tailwind CSS", color: "#38bdf8" },
   { key: "vscode", label: "VS Code", color: "#0078d7" },
-  { key: "paystack", label: "Paystack", color: "#0ba4db" },
+  { key: "autocad", label: "AutoCAD", color: "#e51050" },
 ];
 
 export const learning = [
   { key: "react", label: "React (advanced concepts)" },
   { key: "next", label: "Next.js" },
   { key: "ts", label: "TypeScript" },
+  { key: "revit", label: "Revit (BIM)" },
   { key: "python", label: "Python" },
   { key: "uiux", label: "UI/UX Design" },
 ];
@@ -79,7 +81,7 @@ export const projects = [
     subtitle: "Online store for a fashion brand",
     description:
       "A live e-commerce site for a fashion brand with product listing, cart, Paystack checkout and order tracking, backed by Node.js and Supabase.",
-    image: "/images/projects/weartee.jpg",
+    image: "/weartee-home.png",
     tags: ["JavaScript", "Node.js", "Supabase", "Paystack"],
     live: "https://weartee.com.ng",
     github: "https://github.com/Faruk0g/Weartee",
@@ -94,54 +96,31 @@ export const projects = [
       "No customer accounts needed",
     ],
     screenshots: [
-      { label: "Home Page", src: "/images/projects/weartee-home.jpg" },
-      { label: "Product Page", src: "/images/projects/weartee-product.jpg" },
-      { label: "Cart Page", src: "/images/projects/weartee-cart.jpg" },
-      {
-        label: "Orders / Tracking",
-        src: "/images/projects/weartee-orders.jpg",
-      },
+      { label: "Shop All", src: "/weartee-shop-header.png" },
+      { label: "Product Listing", src: "/weartee-products.png" },
+      { label: "Cart", src: "/weartee-cart.png" },
+      { label: "Checkout: Shipping", src: "/weartee-checkout-shipping.png" },
+      { label: "Checkout: Payment", src: "/weartee-checkout-payment.png" },
     ],
   },
   {
-    slug: "touchline",
-    title: "Touchline",
-    subtitle: "Football academy management dashboard",
+    slug: "thirdline",
+    title: "Thirdline",
+    subtitle: "Internal audit management dashboard",
     description:
-      "A dashboard for managing squads, attendance, fixtures and player assessments, with live stat cards and charts.",
-    image: "/images/projects/touchline.jpg",
-    tags: ["React", "Tailwind CSS", "Recharts"],
+      "An audit management dashboard for tracking active audits, findings, overdue items, audit plan progress and upcoming reviews.",
+    image: "/thirdline.png",
+    tags: ["Audit Management", "Dashboard", "Data Visualization"],
     live: "#",
-    github: "https://github.com/Faruk0g",
+    github: "#",
     overview:
-      "A management dashboard for a football academy, with a dark pitch-green design. Coaches can manage players, track attendance and review assessments in one place.",
+      "A dashboard concept for an internal audit team, bringing audit activity, risk ratings, plan progress and upcoming engagements into one view.",
     features: [
-      "Add, edit, delete, filter and sort players",
-      "Attendance tracking",
-      "Fixtures and assessment reports",
-      "Dynamic stat cards and charts",
-      "Dismissible notifications",
-    ],
-    screenshots: [],
-  },
-  {
-    slug: "marketstack",
-    title: "Marketstack",
-    subtitle: "React e-commerce storefront",
-    description:
-      "A React storefront with category filtering, a live cart badge, quantity controls and a validated checkout flow.",
-    image: "/images/projects/marketstack.jpg",
-    tags: ["React", "React Router", "Context API"],
-    live: "#",
-    github: "https://github.com/Faruk0g",
-    overview:
-      "A four-page React storefront built to practise state management and routing, with the cart handled by Context and useReducer and persisted in localStorage.",
-    features: [
-      "Home, product detail, cart and checkout pages",
-      "Category filtering",
-      "Add to cart with quantity and feedback",
-      "Live cart badge",
-      "Form validation and order confirmation",
+      "Active audit and open finding summaries",
+      "Overdue item and pending response tracking",
+      "Audit plan progress overview",
+      "Findings grouped by risk rating",
+      "Recent activity and upcoming audits",
     ],
     screenshots: [],
   },
@@ -151,7 +130,7 @@ export const projects = [
     subtitle: "Multi-page JavaScript storefront",
     description:
       "A vanilla JavaScript storefront with product details, cart, checkout, saved orders and a tracking page, built with ES modules.",
-    image: "/images/projects/swiftmart.jpg",
+    image: "/swiftmart.png",
     tags: ["HTML", "CSS", "JavaScript"],
     live: "#",
     github: "https://github.com/Faruk0g",
@@ -168,7 +147,7 @@ export const projects = [
 ];
 
 export const resume = {
-  file: "/resume.pdf", // put your CV in public/resume.pdf
+  file: "/Faruq_Olowoeyo_Resume.docx",
   education: [
     {
       degree: "B.Eng, Electrical & Electronics Engineering",

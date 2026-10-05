@@ -1,5 +1,5 @@
 // src/components/Skills.jsx
-import { CreditCard, Palette } from "lucide-react";
+import { CreditCard, Palette, PencilRuler, Building2 } from "lucide-react";
 import {
   FaHtml5,
   FaCss3Alt,
@@ -14,6 +14,7 @@ import {
   SiTailwindcss,
   SiNextdotjs,
   SiTypescript,
+  SiExpress,
 } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
 import { skills, learning } from "../data/portfolio";
@@ -25,11 +26,14 @@ const icons = {
   js: FaJs,
   react: FaReact,
   node: FaNodeJs,
+  express: SiExpress,
   supabase: SiSupabase,
   git: FaGitAlt,
   tailwind: SiTailwindcss,
   vscode: VscVscode,
   paystack: CreditCard,
+  autocad: PencilRuler,
+  revit: Building2,
   next: SiNextdotjs,
   ts: SiTypescript,
   python: FaPython,
@@ -45,9 +49,9 @@ export default function Skills() {
           <span className="pill">My Skills</span>
           <h2>Technologies I work with</h2>
           <p className="skills__intro">
-            I'm constantly learning and improving. Here are the tools and
-            technologies I'm comfortable with (and the ones I'm currently
-            learning).
+            I'm constantly learning and improving. From building web apps to
+            electrical design and installation drawings, here are the tools I'm
+            comfortable with (and the ones I'm currently learning).
           </p>
 
           <ul className="skills__tiles">

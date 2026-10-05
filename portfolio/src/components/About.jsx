@@ -9,7 +9,7 @@ export default function About() {
       <div className="container about__grid">
         {/* photo */}
         <div className="about__photo">
-          <img src={about.photo} alt="Workspace" />
+          <img src={about.photo} alt="Programming and electrical design workspace" />
         </div>
 
         {/* text */}

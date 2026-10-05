@@ -1,0 +1,66 @@
+/* src/components/Footer.css */
+.footer {
+  background: #1b1a19;
+  color: #a8a29a;
+  border-top: 1px solid #2e2c2a;
+  padding: 1.6rem 0 1.4rem;
+}
+
+.footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.footer__logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #f3efe9;
+}
+
+.footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.4rem;
+}
+.footer__links a {
+  font-size: 0.75rem;
+  transition: color 0.15s;
+}
+.footer__links a:hover {
+  color: #f3efe9;
+}
+
+.footer__socials {
+  display: flex;
+  gap: 1rem;
+}
+.footer__socials a {
+  color: #f3efe9;
+  opacity: 0.8;
+  transition: opacity 0.15s;
+}
+.footer__socials a:hover {
+  opacity: 1;
+}
+
+.footer__copy {
+  margin-top: 1.2rem;
+  font-size: 0.7rem;
+  text-align: right;
+}
+
+@media (max-width: 700px) {
+  .footer__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer__copy {
+    text-align: left;
+  }
+}

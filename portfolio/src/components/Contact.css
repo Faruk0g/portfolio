@@ -1,0 +1,95 @@
+/* src/components/Contact.css */
+/* the dark panel stays dark in both themes, like the mock */
+.contact {
+  background: #1b1a19;
+  color: #f3efe9;
+  padding: 4rem 0 3.5rem;
+}
+
+.contact__grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr auto;
+  gap: 3rem;
+  align-items: center;
+}
+
+.contact__pill {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 500;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid #3a3835;
+  color: #a8a29a;
+}
+
+.contact__copy h2 {
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin: 1rem 0 0.7rem;
+}
+.contact__copy p {
+  font-size: 0.88rem;
+  color: #a8a29a;
+  max-width: 420px;
+}
+
+.contact__links {
+  list-style: none;
+  display: grid;
+  gap: 1.1rem;
+}
+.contact__links a {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: #f3efe9;
+  transition: opacity 0.15s;
+}
+.contact__links a:hover {
+  opacity: 0.75;
+}
+.contact__links div {
+  display: flex;
+  flex-direction: column;
+}
+.contact__links span {
+  font-size: 0.72rem;
+  color: #a8a29a;
+}
+.contact__links strong {
+  font-size: 0.84rem;
+  font-weight: 500;
+  word-break: break-all;
+}
+
+.contact__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.8rem 1.5rem;
+  border-radius: 999px;
+  border: 1px solid #4a4743;
+  color: #f3efe9;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    background 0.15s,
+    color 0.15s;
+}
+.contact__btn:hover {
+  background: #f3efe9;
+  color: #1b1a19;
+}
+
+@media (max-width: 900px) {
+  .contact__grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .contact__btn {
+    justify-self: start;
+  }
+}
