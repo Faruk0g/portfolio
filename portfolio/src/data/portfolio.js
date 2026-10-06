@@ -1,3 +1,6 @@
+export const publicUrl = (path) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\/+/, "")}`;
+
 export const profile = {
   name: "Ola",
   fullName: "Olowoeyo Faruq Olasunkanmi",

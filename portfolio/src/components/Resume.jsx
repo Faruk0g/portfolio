@@ -1,6 +1,6 @@
 // src/components/Resume.jsx
 import { GraduationCap, Briefcase, Award, Download, Check } from "lucide-react";
-import { resume } from "../data/portfolio";
+import { resume, publicUrl } from "../data/portfolio";
 import "./Resume.css";
 
 export default function Resume() {
@@ -50,7 +50,7 @@ export default function Resume() {
             <div className="card resume__download">
               <h3>Download My Resume</h3>
               <p>Get a detailed look at my experience, skills and education.</p>
-              <a href={resume.file} download className="btn btn-dark">
+              <a href={publicUrl(resume.file)} download className="btn btn-dark">
                 <Download size={16} /> Download Resume (DOCX)
               </a>
             </div>

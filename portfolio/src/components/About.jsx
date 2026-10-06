@@ -1,6 +1,6 @@
 // src/components/About.jsx
 import { GraduationCap, MapPin, Heart, CircleCheck } from "lucide-react";
-import { profile, about, goals } from "../data/portfolio";
+import { profile, about, goals, publicUrl } from "../data/portfolio";
 import "./About.css";
 
 export default function About() {
@@ -9,7 +9,10 @@ export default function About() {
       <div className="container about__grid">
         {/* photo */}
         <div className="about__photo">
-          <img src={about.photo} alt="Programming and electrical design workspace" />
+          <img
+            src={publicUrl(about.photo)}
+            alt="Programming and electrical design workspace"
+          />
         </div>
 
         {/* text */}

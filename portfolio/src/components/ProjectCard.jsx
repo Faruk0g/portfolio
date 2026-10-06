@@ -1,6 +1,7 @@
 // src/components/ProjectCard.jsx
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
+import { publicUrl } from "../data/portfolio";
 
 export default function ProjectCard({ project }) {
   const { slug, title, description, image, tags } = project;
@@ -8,7 +9,7 @@ export default function ProjectCard({ project }) {
   return (
     <article className="card project-card">
       <div className="project-card__img">
-        <img src={image} alt={title} loading="lazy" />
+        <img src={publicUrl(image)} alt={title} loading="lazy" />
       </div>
 
       <div className="project-card__body">

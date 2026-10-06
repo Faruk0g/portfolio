@@ -4,7 +4,7 @@ import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, ArrowUpRight, Check } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 import Navbar from "../components/Navbar";
-import { projects } from "../data/portfolio";
+import { projects, publicUrl } from "../data/portfolio";
 import "./ProjectDetail.css";
 
 export default function ProjectDetail() {
@@ -49,7 +49,7 @@ export default function ProjectDetail() {
     <>
       <Navbar />
       <main className="container detail">
-        <a href="/#projects" className="detail__back">
+        <a href={`${publicUrl("/")}#projects`} className="detail__back">
           <ArrowLeft size={15} /> Back to Projects
         </a>
 
@@ -95,7 +95,7 @@ export default function ProjectDetail() {
         <div className="detail__grid">
           <div className="detail__gallery card">
             <div className="detail__main">
-              <img src={activeImg} alt={title} />
+              <img src={publicUrl(activeImg)} alt={title} />
             </div>
 
             {gallery.length > 1 && (
@@ -107,7 +107,7 @@ export default function ProjectDetail() {
                       onClick={() => setActiveImg(src)}
                       aria-label={`Show ${label}`}
                     >
-                      <img src={src} alt={label} />
+                      <img src={publicUrl(src)} alt={label} />
                     </button>
                   </li>
                 ))}
@@ -139,7 +139,7 @@ export default function ProjectDetail() {
               {screenshots.map(({ label, src }) => (
                 <li key={src}>
                   <div className="card detail__shot-img">
-                    <img src={src} alt={label} loading="lazy" />
+                    <img src={publicUrl(src)} alt={label} loading="lazy" />
                   </div>
                   <span>{label}</span>
                 </li>
