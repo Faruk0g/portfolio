@@ -1,4 +1,3 @@
-// src/components/Navbar.jsx
 import { useEffect, useState } from "react";
 import { Code2, Moon, Sun, Menu, X } from "lucide-react";
 import { profile, navLinks } from "../data/portfolio";
@@ -11,13 +10,11 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState("#home");
 
-  // apply + persist theme
   useEffect(() => {
     document.documentElement.setAttribute("data-theme", theme);
     localStorage.setItem("theme", theme);
   }, [theme]);
 
-  // highlight the link of the section currently in view
   useEffect(() => {
     const sections = navLinks
       .map((l) => document.querySelector(l.href))
@@ -36,6 +33,17 @@ export default function Navbar() {
     return () => observer.disconnect();
   }, []);
 
+  useEffect(() => {
+    if (!open) return undefined;
+
+    const closeOnEscape = (event) => {
+      if (event.key === "Escape") setOpen(false);
+    };
+
+    window.addEventListener("keydown", closeOnEscape);
+    return () => window.removeEventListener("keydown", closeOnEscape);
+  }, [open]);
+
   return (
     <header className="navbar">
       <div className="container navbar__inner">
@@ -44,7 +52,11 @@ export default function Navbar() {
           <span>{profile.name}</span>
         </a>
 
-        <nav className={`navbar__links ${open ? "is-open" : ""}`}>
+        <nav
+          id="primary-navigation"
+          className={`navbar__links ${open ? "is-open" : ""}`}
+          aria-label="Primary navigation"
+        >
           {navLinks.map((link) => (
             <a
               key={link.href}
@@ -72,7 +84,9 @@ export default function Navbar() {
 
           <button
             className="navbar__icon-btn navbar__burger"
-            aria-label="Menu"
+            aria-label={open ? "Close menu" : "Open menu"}
+            aria-expanded={open}
+            aria-controls="primary-navigation"
             onClick={() => setOpen(!open)}
           >
             {open ? <X size={20} /> : <Menu size={20} />}
