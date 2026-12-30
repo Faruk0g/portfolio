@@ -1,4 +1,3 @@
-// src/components/Skills.jsx
 import { CreditCard, Palette, PencilRuler, Building2 } from "lucide-react";
 import {
   FaHtml5,
@@ -44,8 +43,7 @@ export default function Skills() {
   return (
     <section id="skills" className="skills">
       <div className="container skills__grid">
-        {/* left: tech tiles */}
-        <div>
+        <div className="skills__intro-block">
           <span className="pill">My Skills</span>
           <h2>Technologies I work with</h2>
           <p className="skills__intro">
@@ -53,21 +51,8 @@ export default function Skills() {
             electrical design and installation drawings, here are the tools I'm
             comfortable with (and the ones I'm currently learning).
           </p>
-
-          <ul className="skills__tiles">
-            {skills.map(({ key, label, color }) => {
-              const Icon = icons[key];
-              return (
-                <li key={key} className="card skills__tile">
-                  <Icon size={28} color={color} />
-                  <span>{label}</span>
-                </li>
-              );
-            })}
-          </ul>
         </div>
 
-        {/* right: currently learning */}
         <aside className="card skills__learning">
           <h3>Currently Learning</h3>
           <ul>
@@ -84,6 +69,18 @@ export default function Skills() {
             })}
           </ul>
         </aside>
+
+        <ul className="skills__tiles">
+          {skills.map(({ key, label, color }) => {
+            const Icon = icons[key];
+            return (
+              <li key={key} className="card skills__tile">
+                <Icon size={28} color={color} />
+                <span>{label}</span>
+              </li>
+            );
+          })}
+        </ul>
       </div>
     </section>
   );
