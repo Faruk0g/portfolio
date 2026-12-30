@@ -92,6 +92,10 @@
     display: none;
   }
 
+  .navbar__actions .navbar__cta {
+    display: none;
+  }
+
   .navbar__links {
     position: absolute;
     top: 64px;
